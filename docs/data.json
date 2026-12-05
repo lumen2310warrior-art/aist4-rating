@@ -1,7 +1,7 @@
 {
  "team": "Аист-4",
  "title": "Рейтинг игроков Аист-4",
- "updated": "05.12.2026 03:51",
+ "updated": "05.12.2026 11:32",
  "weights": {
   "game": 1.0,
   "goal": 1.2,
@@ -109,9 +109,9 @@
       "red": 0,
       "op": 0,
       "gk_games": 14,
-      "gk_bonus": 2.38,
-      "total": 27.88,
-      "per_match": 1.99
+      "gk_bonus": 2.73,
+      "total": 28.23,
+      "per_match": 2.02
      },
      {
       "player_id": 5157,
@@ -2529,7 +2529,7 @@
       "home": true,
       "scored": 1,
       "conceded": 10,
-      "expected": 10.25,
+      "expected": 11.4,
       "expected_basis": "соперник",
       "mvp_names": [],
       "group": "championship",
@@ -3127,7 +3127,7 @@
       "home": false,
       "scored": 0,
       "conceded": 10,
-      "expected": 6.57,
+      "expected": 6.56,
       "expected_basis": "лига",
       "mvp_names": [],
       "group": "cup",
@@ -3214,9 +3214,9 @@
       "red": 0,
       "op": 0,
       "gk_games": 16,
-      "gk_bonus": 3.4,
-      "total": 32.4,
-      "per_match": 2.02
+      "gk_bonus": 3.75,
+      "total": 32.75,
+      "per_match": 2.05
      },
      {
       "player_id": 6515,
@@ -5666,7 +5666,7 @@
       "home": true,
       "scored": 1,
       "conceded": 10,
-      "expected": 10.25,
+      "expected": 11.4,
       "expected_basis": "соперник",
       "mvp_names": [],
       "group": "championship",
@@ -6033,7 +6033,7 @@
       "home": false,
       "scored": 0,
       "conceded": 10,
-      "expected": 6.57,
+      "expected": 6.56,
       "expected_basis": "лига",
       "mvp_names": [],
       "group": "cup",
@@ -11224,6 +11224,22 @@
       "per_match": 2.1
      },
      {
+      "player_id": 12696,
+      "name": "Воинцев Алексей",
+      "position": "Вратарь",
+      "games": 2,
+      "goals": 0,
+      "assists": 1,
+      "mvp": 0,
+      "yellow": 0,
+      "red": 0,
+      "op": 0,
+      "gk_games": 2,
+      "gk_bonus": 0.42,
+      "total": 3.42,
+      "per_match": 1.71
+     },
+     {
       "player_id": 2123,
       "name": "Макаров Владислав",
       "position": "Нападающий",
@@ -11238,22 +11254,6 @@
       "gk_bonus": 0.0,
       "total": 3.2,
       "per_match": 1.6
-     },
-     {
-      "player_id": 12696,
-      "name": "Воинцев Алексей",
-      "position": "Вратарь",
-      "games": 2,
-      "goals": 0,
-      "assists": 1,
-      "mvp": 0,
-      "yellow": 0,
-      "red": 0,
-      "op": 0,
-      "gk_games": 2,
-      "gk_bonus": 0.07,
-      "total": 3.08,
-      "per_match": 1.54
      },
      {
       "player_id": 17333,
@@ -11676,7 +11676,7 @@
       "home": true,
       "scored": 1,
       "conceded": 10,
-      "expected": 10.25,
+      "expected": 11.4,
       "expected_basis": "соперник",
       "mvp_names": [],
       "group": "championship",
@@ -11779,7 +11779,7 @@
       "home": false,
       "scored": 0,
       "conceded": 10,
-      "expected": 6.57,
+      "expected": 6.56,
       "expected_basis": "лига",
       "mvp_names": [],
       "group": "cup",
@@ -11871,6 +11871,22 @@
       "per_match": 2.1
      },
      {
+      "player_id": 12696,
+      "name": "Воинцев Алексей",
+      "position": "Вратарь",
+      "games": 2,
+      "goals": 0,
+      "assists": 1,
+      "mvp": 0,
+      "yellow": 0,
+      "red": 0,
+      "op": 0,
+      "gk_games": 2,
+      "gk_bonus": 0.42,
+      "total": 3.42,
+      "per_match": 1.71
+     },
+     {
       "player_id": 2123,
       "name": "Макаров Владислав",
       "position": "Нападающий",
@@ -11885,22 +11901,6 @@
       "gk_bonus": 0.0,
       "total": 3.2,
       "per_match": 1.6
-     },
-     {
-      "player_id": 12696,
-      "name": "Воинцев Алексей",
-      "position": "Вратарь",
-      "games": 2,
-      "goals": 0,
-      "assists": 1,
-      "mvp": 0,
-      "yellow": 0,
-      "red": 0,
-      "op": 0,
-      "gk_games": 2,
-      "gk_bonus": 0.07,
-      "total": 3.08,
-      "per_match": 1.54
      },
      {
       "player_id": 17333,
@@ -12323,7 +12323,7 @@
       "home": true,
       "scored": 1,
       "conceded": 10,
-      "expected": 10.25,
+      "expected": 11.4,
       "expected_basis": "соперник",
       "mvp_names": [],
       "group": "championship",
@@ -12420,7 +12420,7 @@
       "home": false,
       "scored": 0,
       "conceded": 10,
-      "expected": 6.57,
+      "expected": 6.56,
       "expected_basis": "лига",
       "mvp_names": [],
       "group": "cup",
