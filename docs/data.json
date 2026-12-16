@@ -1,7 +1,7 @@
 {
  "team": "Аист-4",
  "title": "Рейтинг игроков Аист-4",
- "updated": "15.12.2026 08:59",
+ "updated": "16.12.2026 05:03",
  "weights": {
   "game": 1.0,
   "goal": 1.2,
@@ -12447,7 +12447,5 @@
    }
   }
  },
- "warnings": [
-  "Страница команды не загружена (HTTPSConnectionPool(host='rfll.ru', port=443): Max retries exceeded with url: /team/827/calendar (Caused by ConnectTimeoutError(<HTTPSConnection(host='rfll.ru', port=443) at 0x72da7fda2f00>, 'Connection to rfll.ru timed out. (connect timeout=30)')))"
- ]
+ "warnings": []
 }
