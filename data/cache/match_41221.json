@@ -1,0 +1,214 @@
+{
+ "match_id": 41221,
+ "home": "Аист-4",
+ "away": "(4:2) Геокомплекс",
+ "home_goals": 4,
+ "away_goals": 4,
+ "date": "25.12 20:30",
+ "home_id": 827,
+ "away_id": null,
+ "events": [
+  {
+   "name": "Селезнев Егор",
+   "second": 373
+  },
+  {
+   "name": "Семенов Александр",
+   "second": 594
+  },
+  {
+   "name": "Селезнев Егор",
+   "second": 1567
+  },
+  {
+   "name": "Демидов Данила",
+   "second": 2101
+  },
+  {
+   "name": "Косьянов Игорь",
+   "second": 2618
+  },
+  {
+   "name": "Прохоров Дмитрий",
+   "second": 2703
+  },
+  {
+   "name": "Максаков Владислав",
+   "second": 2881
+  },
+  {
+   "name": "Мстоян Карен",
+   "second": 3365
+  },
+  {
+   "name": "Демидов Данила",
+   "second": 3641
+  }
+ ],
+ "lineups": {
+  "home": [
+   {
+    "player_id": 12696,
+    "name": "Воинцев Алексей",
+    "position": "Вратарь",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 3562,
+    "name": "Лимонов Дмитрий",
+    "position": "Защитник",
+    "goals": 0,
+    "assists": 2,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 16864,
+    "name": "Селезнев Егор",
+    "position": "Нападающий",
+    "goals": 2,
+    "assists": 1,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 2123,
+    "name": "Макаров Владислав",
+    "position": "Нападающий",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 8756,
+    "name": "Азаров Виталий",
+    "position": "Защитник",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 6515,
+    "name": "Кауров Иван",
+    "position": "Защитник",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 16980,
+    "name": "Демидов Данила",
+    "position": "Нападающий",
+    "goals": 1,
+    "assists": 1,
+    "op": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "player_id": 5157,
+    "name": "Прохоров Дмитрий",
+    "position": "Нападающий",
+    "goals": 1,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   }
+  ],
+  "away": [
+   {
+    "player_id": 17079,
+    "name": "Узенюк Алексей",
+    "position": "Вратарь",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 11832,
+    "name": "Семенов Александр",
+    "position": "Нападающий",
+    "goals": 1,
+    "assists": 2,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 11633,
+    "name": "Косьянов Игорь",
+    "position": "Защитник",
+    "goals": 1,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 9270,
+    "name": "Кирдяшкин Николай",
+    "position": "Нападающий",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 18047,
+    "name": "Максаков Владислав",
+    "position": "Нападающий",
+    "goals": 1,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 11831,
+    "name": "Семенов Степан",
+    "position": "Нападающий",
+    "goals": 0,
+    "assists": 1,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 16971,
+    "name": "Ильин Александр",
+    "position": "Нападающий",
+    "goals": 0,
+    "assists": 0,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   },
+   {
+    "player_id": 12471,
+    "name": "Мстоян Карен",
+    "position": "Нападающий",
+    "goals": 1,
+    "assists": 1,
+    "op": 0,
+    "yellow": 0,
+    "red": 0
+   }
+  ]
+ }
+}
